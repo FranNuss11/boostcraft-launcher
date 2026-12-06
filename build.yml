@@ -1,4 +1,4 @@
-name: Build EXE
+.github/workflows/,name: Build EXE
 on:
   push:
     tags: ['v*']
